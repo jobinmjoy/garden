@@ -1,0 +1,8 @@
+/* styles/globals.css */
+
+@import "tailwindcss";
+
+/* Optional: custom styles */
+body {
+  font-family: 'Poppins', sans-serif;
+}
